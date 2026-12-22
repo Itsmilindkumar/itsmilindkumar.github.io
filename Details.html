@@ -64,33 +64,50 @@
           <!-- TOC -->
           <nav class="toc-col" style="position:sticky; top:88px; display:flex; flex-direction:column; gap:2px; font-size:13.5px;">
             <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.08em; color:var(--ink-faint); text-transform:uppercase; margin-bottom:10px;">On this page</div>
+            <a class="toc-link" href="#hubspot-crm-demo" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">HubSpot CRM Demo</a>
             <a class="toc-link" href="#inbound-pipeline" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Live Inbound Pipeline</a>
             <a class="toc-link" href="#ai-lead-funnel" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">AI-Automated Lead Funnel</a>
+            <a class="toc-link" href="#arora-lemon" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Arora Lemon Brand Study</a>
             <a class="toc-link" href="#tapeservice" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Market Expansion, tapeservice</a>
             <a class="toc-link" href="#leave-mvp" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Leave-Management MVP</a>
-            <a class="toc-link" href="#demand-validation" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Product Demand Validation</a>
             <a class="toc-link" href="#runner-app" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Runner Safety App Concept</a>
-            <a class="toc-link" href="#kick90mins" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Kick90Mins</a>
             <a class="toc-link" href="#naturustic" style="border-left:2px solid var(--line); padding:6px 0 6px 12px; color:var(--ink-soft);">Naturustic</a>
           </nav>
 
           <!-- CONTENT -->
           <div style="display:flex; flex-direction:column; gap:64px; min-width:0;">
 
+            <article id="hubspot-crm-demo">
+              <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">CRM Build · demo, synthetic data</div>
+              <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">HubSpot CRM &amp; Lead Funnel</h2>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">I wanted a CRM I could show, not just describe. So I built one in a free HubSpot account. Every person and company in it is fictional, and I say so on the record itself with an "Is demo record" flag.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">The data model comes first. I added 8 custom properties, each with a written description, and put limits on the score fields (fit 0-50, engagement 0-50, total 0-100) so nobody can enter a bad value. Two things in HubSpot did not fit how a team actually works: job function is free text, so I built a dropdown, and every imported contact is tagged "Offline sources", so I added a lead source field to keep the real origin.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">I imported 60 contacts and 28 companies in one import: 88 new records, 0 errors. I planted 4 duplicate pairs and merged them by hand, which left 56 demo contacts. Then I built 7 segments, each with a stated purpose, such as senior decision makers for targeting and missing function for data cleaning.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Lead scoring is modelled in a spreadsheet so far, because HubSpot's own scoring and duplicate tool need paid plans. The point values are a reasoned first draft, not calibrated on real customer data, and I am still choosing the stage thresholds.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">Next: a deal pipeline with fictional deals, a funnel and lead source report, workflows, one email test and a consent setup. I will add each here once it is built.</p>
+            </article>
+
             <article id="inbound-pipeline">
               <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">Marketing Automation &amp; CRM Build</div>
               <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">Live Inbound Pipeline</h2>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Most of my outreach was going through the same manual bottleneck: someone shows interest, I have to notice, then I have to sort who's actually worth following up with. This project was about removing that bottleneck entirely.</p>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Built end to end in HubSpot: a landing page with a single clear CTA, leading into a lead-capture form. The moment someone submits, two things happen automatically, they get an email with my resume, and the CRM classifies them into MQL, SQL or Hot based on how they engaged. No manual triage, no lead sitting unsorted in an inbox.</p>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">It's live right now: <a href="https://246844329.hs-sites-na2.com/home" target="_blank" rel="noopener" style="border-bottom:1px solid var(--ink);">246844329.hs-sites-na2.com/home</a>.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">When someone showed interest in my work, I was following up by hand. This project was a first step toward handling that inside a CRM.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Built in HubSpot: a landing page with a single clear call to action, leading into a lead-capture form. When someone submits it, they receive an email with my resume and the contact is created in the CRM.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">It is live right now: <a href="https://246844329.hs-sites-na2.com/home" target="_blank" rel="noopener" style="border-bottom:1px solid var(--ink);">246844329.hs-sites-na2.com/home</a>.</p>
             </article>
 
             <article id="ai-lead-funnel">
               <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">Growth Automation</div>
               <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">AI-Automated Lead Funnel</h2>
               <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">I didn't want to build a full automated outreach system on a guess. So the sequence mattered: prove the idea first, cheaply, before committing to the build.</p>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Step one was a simple landing page tested with targeted Meta Ads and Google Ads campaigns, just to see whether the concept converted at all before spending time on infrastructure. Once it did, 3.42% CTR and €0.50 per lead, I built the actual system: a Framer landing page feeding into Make.com, which handles the workflow logic, with Gemini generating the personalised copy for each outreach email.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Step one was a simple landing page tested with targeted Meta Ads and Google Ads campaigns, just to see whether the concept converted at all before spending time on infrastructure. The test came back at 3.42% CTR and €0.50 per lead, so I built the actual system: a Framer landing page feeding into Make.com, which handles the workflow logic, with Gemini generating the personalised copy for each outreach email.</p>
               <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">The result is a lightweight, no-code automation stack that finds and reaches people without me writing each message by hand.</p>
+            </article>
+
+            <article id="arora-lemon">
+              <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">Independent project · Customer research</div>
+              <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">Arora Lemon brand-perception study</h2>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">The question was how customers see the Arora Lemon brand.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">I used Keller's Customer-Based Brand Equity model as the structure, and combined a survey with interviews, so the numbers and the reasons behind them could be read together.</p>
             </article>
 
             <article id="tapeservice">
@@ -103,33 +120,19 @@
 
             <article id="leave-mvp">
               <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">Cognizant Technology Solutions</div>
-              <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">An end-to-end leave-management MVP</h2>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Leave requests were going through a manual chain: employee asks, manager approves, someone updates the calendar and dashboard by hand. Every step was a place for something to get lost or delayed.</p>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">I automated the full flow so a request routes for approval and updates the calendar and dashboard on its own, removing the manual coordination that used to sit between each step.</p>
+              <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">A leave-management MVP</h2>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Leave requests were going through a manual chain, and the teams using it came from several departments and companies working together on the same projects.</p>
+              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">I built an MVP that automated leave requests and approvals across those departments and companies, so the request-and-approval step no longer depended on manual follow-up.</p>
             </article>
 
-            <article id="demand-validation">
-              <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">Market Research &amp; Paid Media</div>
-              <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">Product Demand Validation</h2>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">Before committing further resources to a product idea, I wanted real signal, not opinion. So I built a custom landing page and ran interest-targeted Meta ad campaigns against it, then used the campaign data itself to keep tightening the funnel.</p>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">That iteration is what pushed the result to 3.92% CTR, 4× the industry benchmark, while cutting cost-per-result by 57%.</p>
-            </article>
-
-            <article id="runner-app">
+                        <article id="runner-app">
               <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">New Product Development &amp; Marketing</div>
               <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">Runner Safety App Concept</h2>
               <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">The starting point was a real problem: runners, especially solo or off-hours, don't have a good way to signal distress or avoid unsafe density spikes in real time. I designed the concept in Figma around two core features, crowd-density mapping and a built-in SOS.</p>
               <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">Rather than build the full product on a hunch, I validated the demand first: user surveys, TAM/SAM/SOM sizing, and a competitor scan to see what was already out there and where the gap actually was.</p>
             </article>
 
-            <article id="kick90mins">
-              <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">Freelance, since 2023</div>
-              <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">Kick90Mins</h2>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75; margin-bottom:14px;">A niche football content platform where I own content strategy and SEO end to end. The approach is simple in principle and constant in practice: use Google Analytics to see what content actually earns attention, then keep iterating toward more of that.</p>
-              <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">That loop is what's behind the 30% growth in organic engagement.</p>
-            </article>
-
-            <article id="naturustic">
+                        <article id="naturustic">
               <div style="font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">In progress</div>
               <h2 style="font-size:clamp(24px,3vw,30px); margin-bottom:16px;">Naturustic</h2>
               <p style="font-size:15.5px; color:var(--ink-soft); line-height:1.75;">Currently building this one: a blog focused on flagging the harmful chemicals and toxins hiding in everyday products, and pointing readers toward safer, natural alternatives instead. More detail goes here as the site takes shape.</p>
